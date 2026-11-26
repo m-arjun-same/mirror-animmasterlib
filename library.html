@@ -1,0 +1,866 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AnimMaster Library — 279 Components</title><style>
+*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,sans-serif;background:#0b0b0f;color:#f2f2f5}
+header{position:sticky;top:0;background:rgba(11,11,15,.92);backdrop-filter:blur(8px);padding:16px 20px;z-index:9;border-bottom:1px solid #222}
+h1{margin:0 0 4px;font-size:22px}p{margin:0;color:#9a9aa5;font-size:13px}
+input{width:100%;margin:12px 0;padding:12px;border-radius:10px;border:1px solid #2a2a33;background:#15151c;color:#fff;font-size:15px}
+.chips{display:flex;gap:8px;flex-wrap:wrap} .chip{padding:7px 12px;border-radius:99px;border:1px solid #2a2a33;background:#15151c;color:#ddd;cursor:pointer;font-size:13px}
+.chip.on{background:#fff;color:#000;border-color:#fff}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px;padding:18px}
+.card{background:#15151c;border:1px solid #23232c;border-radius:14px;overflow:hidden;cursor:pointer;position:relative}
+.card img,.card video{width:100%;aspect-ratio:4/3;object-fit:cover;display:block} .card video{position:absolute;top:0;left:0;opacity:0} .card:hover video,.card.play video{opacity:1}
+.meta{padding:10px 12px;display:flex;flex-direction:column} .meta span{color:#9a9aa5;font-size:12px}
+#view{position:fixed;inset:0;background:rgba(0,0,0,.94);display:none;place-items:center;z-index:20} #view.open{display:grid} #view video{max-width:92vw;max-height:82vh;border-radius:12px} #view b{position:absolute;top:18px;left:20px} #view button{position:absolute;top:14px;right:16px;font-size:22px;background:none;border:0;color:#fff;cursor:pointer}
+.count{padding:0 20px;color:#9a9aa5;font-size:13px}
+</style></head><body>
+<header><h1>AnimMaster Library</h1><p>279 components · 14 categories · hover = play motion · tap = full view · original pages: <a href="./index.html" style="color:#fff">mirror home</a></p>
+<input id="q" placeholder="Search component… e.g. scroll-12, hero, webgl">
+<div class="chips"><button class="chip on" data-cat="All">All (279)</button><button class="chip" data-cat="3D">3D (20)</button><button class="chip" data-cat="Background">Background (10)</button><button class="chip" data-cat="Grid">Grid (10)</button><button class="chip" data-cat="Hero">Hero (24)</button><button class="chip" data-cat="Hover">Hover (19)</button><button class="chip" data-cat="Menus">Menus (18)</button><button class="chip" data-cat="Mouse">Mouse (18)</button><button class="chip" data-cat="Page Transitions">Page Transitions (15)</button><button class="chip" data-cat="Physics">Physics (9)</button><button class="chip" data-cat="SVG">SVG (10)</button><button class="chip" data-cat="Scroll">Scroll (71)</button><button class="chip" data-cat="Sliders">Sliders (23)</button><button class="chip" data-cat="Text">Text (13)</button><button class="chip" data-cat="WebGL">WebGL (19)</button></div></header>
+<div class="count" id="count"></div><main class="grid" id="grid"><article class="card" data-cat="3D" data-id="3d-1">
+<img loading="lazy" src="assets/previews/3d-1-500.webp" alt="3d-1">
+<video loop muted playsinline preload="none" data-src="assets/previews/3d-1-650.webm"></video>
+<div class="meta"><b>3d-1</b><span>3D · 3D Animation</span></div></article><article class="card" data-cat="3D" data-id="3d-10">
+<img loading="lazy" src="assets/previews/3d-10-500.webp" alt="3d-10">
+<video loop muted playsinline preload="none" data-src="assets/previews/3d-10-650.webm"></video>
+<div class="meta"><b>3d-10</b><span>3D · 3D Animation</span></div></article><article class="card" data-cat="3D" data-id="3d-12">
+<img loading="lazy" src="assets/previews/3d-12-500.webp" alt="3d-12">
+<video loop muted playsinline preload="none" data-src="assets/previews/3d-12-650.webm"></video>
+<div class="meta"><b>3d-12</b><span>3D · 3D Animation</span></div></article><article class="card" data-cat="3D" data-id="3d-13">
+<img loading="lazy" src="assets/previews/3d-13-500.webp" alt="3d-13">
+<video loop muted playsinline preload="none" data-src="assets/previews/3d-13-650.webm"></video>
+<div class="meta"><b>3d-13</b><span>3D · 3D Animation</span></div></article><article class="card" data-cat="3D" data-id="3d-15">
+<img loading="lazy" src="assets/previews/3d-15-500.webp" alt="3d-15">
+<video loop muted playsinline preload="none" data-src="assets/previews/3d-15-650.webm"></video>
+<div class="meta"><b>3d-15</b><span>3D · 3D Animation</span></div></article><article class="card" data-cat="3D" data-id="3d-16">
+<img loading="lazy" src="assets/previews/3d-16-500.webp" alt="3d-16">
+<video loop muted playsinline preload="none" data-src="assets/previews/3d-16-650.webm"></video>
+<div class="meta"><b>3d-16</b><span>3D · 3D Animation</span></div></article><article class="card" data-cat="3D" data-id="3d-17">
+<img loading="lazy" src="assets/previews/3d-17-500.webp" alt="3d-17">
+<video loop muted playsinline preload="none" data-src="assets/previews/3d-17-650.webm"></video>
+<div class="meta"><b>3d-17</b><span>3D · 3D Animation</span></div></article><article class="card" data-cat="3D" data-id="3d-18">
+<img loading="lazy" src="assets/previews/3d-18-500.webp" alt="3d-18">
+<video loop muted playsinline preload="none" data-src="assets/previews/3d-18-650.webm"></video>
+<div class="meta"><b>3d-18</b><span>3D · 3D Animation</span></div></article><article class="card" data-cat="3D" data-id="3d-19">
+<img loading="lazy" src="assets/previews/3d-19-500.webp" alt="3d-19">
+<video loop muted playsinline preload="none" data-src="assets/previews/3d-19-650.webm"></video>
+<div class="meta"><b>3d-19</b><span>3D · 3D Animation</span></div></article><article class="card" data-cat="3D" data-id="3d-2">
+<img loading="lazy" src="assets/previews/3d-2-500.webp" alt="3d-2">
+<video loop muted playsinline preload="none" data-src="assets/previews/3d-2-650.webm"></video>
+<div class="meta"><b>3d-2</b><span>3D · 3D Animation</span></div></article><article class="card" data-cat="3D" data-id="3d-20">
+<img loading="lazy" src="assets/previews/3d-20-500.webp" alt="3d-20">
+<video loop muted playsinline preload="none" data-src="assets/previews/3d-20-650.webm"></video>
+<div class="meta"><b>3d-20</b><span>3D · 3D Animation</span></div></article><article class="card" data-cat="3D" data-id="3d-21">
+<img loading="lazy" src="assets/previews/3d-21-500.webp" alt="3d-21">
+<video loop muted playsinline preload="none" data-src="assets/previews/3d-21-650.webm"></video>
+<div class="meta"><b>3d-21</b><span>3D · 3D Animation</span></div></article><article class="card" data-cat="3D" data-id="3d-22">
+<img loading="lazy" src="assets/previews/3d-22-500.webp" alt="3d-22">
+<video loop muted playsinline preload="none" data-src="assets/previews/3d-22-650.webm"></video>
+<div class="meta"><b>3d-22</b><span>3D · 3D Animation</span></div></article><article class="card" data-cat="3D" data-id="3d-23">
+<img loading="lazy" src="assets/previews/3d-23-500.webp" alt="3d-23">
+<video loop muted playsinline preload="none" data-src="assets/previews/3d-23-650.webm"></video>
+<div class="meta"><b>3d-23</b><span>3D · 3D Animation</span></div></article><article class="card" data-cat="3D" data-id="3d-3">
+<img loading="lazy" src="assets/previews/3d-3-500.webp" alt="3d-3">
+<video loop muted playsinline preload="none" data-src="assets/previews/3d-3-650.webm"></video>
+<div class="meta"><b>3d-3</b><span>3D · 3D Animation</span></div></article><article class="card" data-cat="3D" data-id="3d-4">
+<img loading="lazy" src="assets/previews/3d-4-500.webp" alt="3d-4">
+<video loop muted playsinline preload="none" data-src="assets/previews/3d-4-650.webm"></video>
+<div class="meta"><b>3d-4</b><span>3D · 3D Animation</span></div></article><article class="card" data-cat="3D" data-id="3d-5">
+<img loading="lazy" src="assets/previews/3d-5-500.webp" alt="3d-5">
+<video loop muted playsinline preload="none" data-src="assets/previews/3d-5-650.webm"></video>
+<div class="meta"><b>3d-5</b><span>3D · 3D Animation</span></div></article><article class="card" data-cat="3D" data-id="3d-7">
+<img loading="lazy" src="assets/previews/3d-7-500.webp" alt="3d-7">
+<video loop muted playsinline preload="none" data-src="assets/previews/3d-7-650.webm"></video>
+<div class="meta"><b>3d-7</b><span>3D · 3D Animation</span></div></article><article class="card" data-cat="3D" data-id="3d-8">
+<img loading="lazy" src="assets/previews/3d-8-500.webp" alt="3d-8">
+<video loop muted playsinline preload="none" data-src="assets/previews/3d-8-650.webm"></video>
+<div class="meta"><b>3d-8</b><span>3D · 3D Animation</span></div></article><article class="card" data-cat="3D" data-id="3d-9">
+<img loading="lazy" src="assets/previews/3d-9-500.webp" alt="3d-9">
+<video loop muted playsinline preload="none" data-src="assets/previews/3d-9-650.webm"></video>
+<div class="meta"><b>3d-9</b><span>3D · 3D Animation</span></div></article><article class="card" data-cat="Background" data-id="bg-1">
+<img loading="lazy" src="assets/previews/bg-1-500.webp" alt="bg-1">
+<video loop muted playsinline preload="none" data-src="assets/previews/bg-1-650.webm"></video>
+<div class="meta"><b>bg-1</b><span>Background · Background Animation</span></div></article><article class="card" data-cat="Background" data-id="bg-11">
+<img loading="lazy" src="assets/previews/bg-11-500.webp" alt="bg-11">
+<video loop muted playsinline preload="none" data-src="assets/previews/bg-11-650.webm"></video>
+<div class="meta"><b>bg-11</b><span>Background · Background Animation</span></div></article><article class="card" data-cat="Background" data-id="bg-2">
+<img loading="lazy" src="assets/previews/bg-2-500.webp" alt="bg-2">
+<video loop muted playsinline preload="none" data-src="assets/previews/bg-2-650.webm"></video>
+<div class="meta"><b>bg-2</b><span>Background · Background Animation</span></div></article><article class="card" data-cat="Background" data-id="bg-3">
+<img loading="lazy" src="assets/previews/bg-3-500.webp" alt="bg-3">
+<video loop muted playsinline preload="none" data-src="assets/previews/bg-3-650.webm"></video>
+<div class="meta"><b>bg-3</b><span>Background · Background Animation</span></div></article><article class="card" data-cat="Background" data-id="bg-4">
+<img loading="lazy" src="assets/previews/bg-4-500.webp" alt="bg-4">
+<video loop muted playsinline preload="none" data-src="assets/previews/bg-4-650.webm"></video>
+<div class="meta"><b>bg-4</b><span>Background · Background Animation</span></div></article><article class="card" data-cat="Background" data-id="bg-5">
+<img loading="lazy" src="assets/previews/bg-5-500.webp" alt="bg-5">
+<video loop muted playsinline preload="none" data-src="assets/previews/bg-5-650.webm"></video>
+<div class="meta"><b>bg-5</b><span>Background · Background Animation</span></div></article><article class="card" data-cat="Background" data-id="bg-6">
+<img loading="lazy" src="assets/previews/bg-6-500.webp" alt="bg-6">
+<video loop muted playsinline preload="none" data-src="assets/previews/bg-6-650.webm"></video>
+<div class="meta"><b>bg-6</b><span>Background · Background Animation</span></div></article><article class="card" data-cat="Background" data-id="bg-7">
+<img loading="lazy" src="assets/previews/bg-7-500.webp" alt="bg-7">
+<video loop muted playsinline preload="none" data-src="assets/previews/bg-7-650.webm"></video>
+<div class="meta"><b>bg-7</b><span>Background · Background Animation</span></div></article><article class="card" data-cat="Background" data-id="bg-8">
+<img loading="lazy" src="assets/previews/bg-8-500.webp" alt="bg-8">
+<video loop muted playsinline preload="none" data-src="assets/previews/bg-8-650.webm"></video>
+<div class="meta"><b>bg-8</b><span>Background · Background Animation</span></div></article><article class="card" data-cat="Background" data-id="bg-9">
+<img loading="lazy" src="assets/previews/bg-9-500.webp" alt="bg-9">
+<video loop muted playsinline preload="none" data-src="assets/previews/bg-9-650.webm"></video>
+<div class="meta"><b>bg-9</b><span>Background · Background Animation</span></div></article><article class="card" data-cat="Grid" data-id="grid-1">
+<img loading="lazy" src="assets/previews/grid-1-500.webp" alt="grid-1">
+<video loop muted playsinline preload="none" data-src="assets/previews/grid-1-650.webm"></video>
+<div class="meta"><b>grid-1</b><span>Grid · Grid Animation</span></div></article><article class="card" data-cat="Grid" data-id="grid-10">
+<img loading="lazy" src="assets/previews/grid-10-500.webp" alt="grid-10">
+<video loop muted playsinline preload="none" data-src="assets/previews/grid-10-650.webm"></video>
+<div class="meta"><b>grid-10</b><span>Grid · Grid Animation</span></div></article><article class="card" data-cat="Grid" data-id="grid-2">
+<img loading="lazy" src="assets/previews/grid-2-500.webp" alt="grid-2">
+<video loop muted playsinline preload="none" data-src="assets/previews/grid-2-650.webm"></video>
+<div class="meta"><b>grid-2</b><span>Grid · Grid Animation</span></div></article><article class="card" data-cat="Grid" data-id="grid-3">
+<img loading="lazy" src="assets/previews/grid-3-500.webp" alt="grid-3">
+<video loop muted playsinline preload="none" data-src="assets/previews/grid-3-650.webm"></video>
+<div class="meta"><b>grid-3</b><span>Grid · Grid Animation</span></div></article><article class="card" data-cat="Grid" data-id="grid-4">
+<img loading="lazy" src="assets/previews/grid-4-500.webp" alt="grid-4">
+<video loop muted playsinline preload="none" data-src="assets/previews/grid-4-650.webm"></video>
+<div class="meta"><b>grid-4</b><span>Grid · Grid Animation</span></div></article><article class="card" data-cat="Grid" data-id="grid-5">
+<img loading="lazy" src="assets/previews/grid-5-500.webp" alt="grid-5">
+<video loop muted playsinline preload="none" data-src="assets/previews/grid-5-650.webm"></video>
+<div class="meta"><b>grid-5</b><span>Grid · Grid Animation</span></div></article><article class="card" data-cat="Grid" data-id="grid-6">
+<img loading="lazy" src="assets/previews/grid-6-500.webp" alt="grid-6">
+<video loop muted playsinline preload="none" data-src="assets/previews/grid-6-650.webm"></video>
+<div class="meta"><b>grid-6</b><span>Grid · Grid Animation</span></div></article><article class="card" data-cat="Grid" data-id="grid-7">
+<img loading="lazy" src="assets/previews/grid-7-500.webp" alt="grid-7">
+<video loop muted playsinline preload="none" data-src="assets/previews/grid-7-650.webm"></video>
+<div class="meta"><b>grid-7</b><span>Grid · Grid Animation</span></div></article><article class="card" data-cat="Grid" data-id="grid-8">
+<img loading="lazy" src="assets/previews/grid-8-500.webp" alt="grid-8">
+<video loop muted playsinline preload="none" data-src="assets/previews/grid-8-650.webm"></video>
+<div class="meta"><b>grid-8</b><span>Grid · Grid Animation</span></div></article><article class="card" data-cat="Grid" data-id="grid-9">
+<img loading="lazy" src="assets/previews/grid-9-500.webp" alt="grid-9">
+<video loop muted playsinline preload="none" data-src="assets/previews/grid-9-650.webm"></video>
+<div class="meta"><b>grid-9</b><span>Grid · Grid Animation</span></div></article><article class="card" data-cat="Hero" data-id="hero-1">
+<img loading="lazy" src="assets/previews/hero-1-500.webp" alt="hero-1">
+<video loop muted playsinline preload="none" data-src="assets/previews/hero-1-650.webm"></video>
+<div class="meta"><b>hero-1</b><span>Hero · Hero Animation</span></div></article><article class="card" data-cat="Hero" data-id="hero-10">
+<img loading="lazy" src="assets/previews/hero-10-500.webp" alt="hero-10">
+<video loop muted playsinline preload="none" data-src="assets/previews/hero-10-650.webm"></video>
+<div class="meta"><b>hero-10</b><span>Hero · Hero Animation</span></div></article><article class="card" data-cat="Hero" data-id="hero-11">
+<img loading="lazy" src="assets/previews/hero-11-500.webp" alt="hero-11">
+<video loop muted playsinline preload="none" data-src="assets/previews/hero-11-650.webm"></video>
+<div class="meta"><b>hero-11</b><span>Hero · Hero Animation</span></div></article><article class="card" data-cat="Hero" data-id="hero-12">
+<img loading="lazy" src="assets/previews/hero-12-500.webp" alt="hero-12">
+<video loop muted playsinline preload="none" data-src="assets/previews/hero-12-650.webm"></video>
+<div class="meta"><b>hero-12</b><span>Hero · Hero Animation</span></div></article><article class="card" data-cat="Hero" data-id="hero-13">
+<img loading="lazy" src="assets/previews/hero-13-500.webp" alt="hero-13">
+<video loop muted playsinline preload="none" data-src="assets/previews/hero-13-650.webm"></video>
+<div class="meta"><b>hero-13</b><span>Hero · Hero Animation</span></div></article><article class="card" data-cat="Hero" data-id="hero-14">
+<img loading="lazy" src="assets/previews/hero-14-500.webp" alt="hero-14">
+<video loop muted playsinline preload="none" data-src="assets/previews/hero-14-650.webm"></video>
+<div class="meta"><b>hero-14</b><span>Hero · Hero Animation</span></div></article><article class="card" data-cat="Hero" data-id="hero-16">
+<img loading="lazy" src="assets/previews/hero-16-500.webp" alt="hero-16">
+<video loop muted playsinline preload="none" data-src="assets/previews/hero-16-650.webm"></video>
+<div class="meta"><b>hero-16</b><span>Hero · Hero Animation</span></div></article><article class="card" data-cat="Hero" data-id="hero-17">
+<img loading="lazy" src="assets/previews/hero-17-500.webp" alt="hero-17">
+<video loop muted playsinline preload="none" data-src="assets/previews/hero-17-650.webm"></video>
+<div class="meta"><b>hero-17</b><span>Hero · Hero Animation</span></div></article><article class="card" data-cat="Hero" data-id="hero-18">
+<img loading="lazy" src="assets/previews/hero-18-500.webp" alt="hero-18">
+<video loop muted playsinline preload="none" data-src="assets/previews/hero-18-650.webm"></video>
+<div class="meta"><b>hero-18</b><span>Hero · Hero Animation</span></div></article><article class="card" data-cat="Hero" data-id="hero-19">
+<img loading="lazy" src="assets/previews/hero-19-500.webp" alt="hero-19">
+<video loop muted playsinline preload="none" data-src="assets/previews/hero-19-650.webm"></video>
+<div class="meta"><b>hero-19</b><span>Hero · Hero Animation</span></div></article><article class="card" data-cat="Hero" data-id="hero-2">
+<img loading="lazy" src="assets/previews/hero-2-500.webp" alt="hero-2">
+<video loop muted playsinline preload="none" data-src="assets/previews/hero-2-650.webm"></video>
+<div class="meta"><b>hero-2</b><span>Hero · Hero Animation</span></div></article><article class="card" data-cat="Hero" data-id="hero-20">
+<img loading="lazy" src="assets/previews/hero-20-500.webp" alt="hero-20">
+<video loop muted playsinline preload="none" data-src="assets/previews/hero-20-650.webm"></video>
+<div class="meta"><b>hero-20</b><span>Hero · Hero Animation</span></div></article><article class="card" data-cat="Hero" data-id="hero-21">
+<img loading="lazy" src="assets/previews/hero-21-500.webp" alt="hero-21">
+<video loop muted playsinline preload="none" data-src="assets/previews/hero-21-650.webm"></video>
+<div class="meta"><b>hero-21</b><span>Hero · Hero Animation</span></div></article><article class="card" data-cat="Hero" data-id="hero-22">
+<img loading="lazy" src="assets/previews/hero-22-500.webp" alt="hero-22">
+<video loop muted playsinline preload="none" data-src="assets/previews/hero-22-650.webm"></video>
+<div class="meta"><b>hero-22</b><span>Hero · Hero Animation</span></div></article><article class="card" data-cat="Hero" data-id="hero-23">
+<img loading="lazy" src="assets/previews/hero-23-500.webp" alt="hero-23">
+<video loop muted playsinline preload="none" data-src="assets/previews/hero-23-650.webm"></video>
+<div class="meta"><b>hero-23</b><span>Hero · Hero Animation</span></div></article><article class="card" data-cat="Hero" data-id="hero-24">
+<img loading="lazy" src="assets/previews/hero-24-500.webp" alt="hero-24">
+<video loop muted playsinline preload="none" data-src="assets/previews/hero-24-650.webm"></video>
+<div class="meta"><b>hero-24</b><span>Hero · Hero Animation</span></div></article><article class="card" data-cat="Hero" data-id="hero-25">
+<img loading="lazy" src="assets/previews/hero-25-500.webp" alt="hero-25">
+<video loop muted playsinline preload="none" data-src="assets/previews/hero-25-650.webm"></video>
+<div class="meta"><b>hero-25</b><span>Hero · Hero Animation</span></div></article><article class="card" data-cat="Hero" data-id="hero-26">
+<img loading="lazy" src="assets/previews/hero-26-500.webp" alt="hero-26">
+<video loop muted playsinline preload="none" data-src="assets/previews/hero-26-650.webm"></video>
+<div class="meta"><b>hero-26</b><span>Hero · Hero Animation</span></div></article><article class="card" data-cat="Hero" data-id="hero-27">
+<img loading="lazy" src="assets/previews/hero-27-500.webp" alt="hero-27">
+<video loop muted playsinline preload="none" data-src="assets/previews/hero-27-650.webm"></video>
+<div class="meta"><b>hero-27</b><span>Hero · Hero Animation</span></div></article><article class="card" data-cat="Hero" data-id="hero-3">
+<img loading="lazy" src="assets/previews/hero-3-500.webp" alt="hero-3">
+<video loop muted playsinline preload="none" data-src="assets/previews/hero-3-650.webm"></video>
+<div class="meta"><b>hero-3</b><span>Hero · Hero Animation</span></div></article><article class="card" data-cat="Hero" data-id="hero-5">
+<img loading="lazy" src="assets/previews/hero-5-500.webp" alt="hero-5">
+<video loop muted playsinline preload="none" data-src="assets/previews/hero-5-650.webm"></video>
+<div class="meta"><b>hero-5</b><span>Hero · Hero Animation</span></div></article><article class="card" data-cat="Hero" data-id="hero-7">
+<img loading="lazy" src="assets/previews/hero-7-500.webp" alt="hero-7">
+<video loop muted playsinline preload="none" data-src="assets/previews/hero-7-650.webm"></video>
+<div class="meta"><b>hero-7</b><span>Hero · Hero Animation</span></div></article><article class="card" data-cat="Hero" data-id="hero-8">
+<img loading="lazy" src="assets/previews/hero-8-500.webp" alt="hero-8">
+<video loop muted playsinline preload="none" data-src="assets/previews/hero-8-650.webm"></video>
+<div class="meta"><b>hero-8</b><span>Hero · Hero Animation</span></div></article><article class="card" data-cat="Hero" data-id="hero-9">
+<img loading="lazy" src="assets/previews/hero-9-500.webp" alt="hero-9">
+<video loop muted playsinline preload="none" data-src="assets/previews/hero-9-650.webm"></video>
+<div class="meta"><b>hero-9</b><span>Hero · Hero Animation</span></div></article><article class="card" data-cat="Hover" data-id="hover-1">
+<img loading="lazy" src="assets/previews/hover-1-500.webp" alt="hover-1">
+<video loop muted playsinline preload="none" data-src="assets/previews/hover-1-650.webm"></video>
+<div class="meta"><b>hover-1</b><span>Hover · Hover Effect</span></div></article><article class="card" data-cat="Hover" data-id="hover-11">
+<img loading="lazy" src="assets/previews/hover-11-500.webp" alt="hover-11">
+<video loop muted playsinline preload="none" data-src="assets/previews/hover-11-650.webm"></video>
+<div class="meta"><b>hover-11</b><span>Hover · Hover Effect</span></div></article><article class="card" data-cat="Hover" data-id="hover-12">
+<img loading="lazy" src="assets/previews/hover-12-500.webp" alt="hover-12">
+<video loop muted playsinline preload="none" data-src="assets/previews/hover-12-650.webm"></video>
+<div class="meta"><b>hover-12</b><span>Hover · Hover Effect</span></div></article><article class="card" data-cat="Hover" data-id="hover-13">
+<img loading="lazy" src="assets/previews/hover-13-500.webp" alt="hover-13">
+<video loop muted playsinline preload="none" data-src="assets/previews/hover-13-650.webm"></video>
+<div class="meta"><b>hover-13</b><span>Hover · Hover Effect</span></div></article><article class="card" data-cat="Hover" data-id="hover-14">
+<img loading="lazy" src="assets/previews/hover-14-500.webp" alt="hover-14">
+<video loop muted playsinline preload="none" data-src="assets/previews/hover-14-650.webm"></video>
+<div class="meta"><b>hover-14</b><span>Hover · Hover Effect</span></div></article><article class="card" data-cat="Hover" data-id="hover-15">
+<img loading="lazy" src="assets/previews/hover-15-500.webp" alt="hover-15">
+<video loop muted playsinline preload="none" data-src="assets/previews/hover-15-650.webm"></video>
+<div class="meta"><b>hover-15</b><span>Hover · Hover Effect</span></div></article><article class="card" data-cat="Hover" data-id="hover-16">
+<img loading="lazy" src="assets/previews/hover-16-500.webp" alt="hover-16">
+<video loop muted playsinline preload="none" data-src="assets/previews/hover-16-650.webm"></video>
+<div class="meta"><b>hover-16</b><span>Hover · Hover Effect</span></div></article><article class="card" data-cat="Hover" data-id="hover-17">
+<img loading="lazy" src="assets/previews/hover-17-500.webp" alt="hover-17">
+<video loop muted playsinline preload="none" data-src="assets/previews/hover-17-650.webm"></video>
+<div class="meta"><b>hover-17</b><span>Hover · Hover Effect</span></div></article><article class="card" data-cat="Hover" data-id="hover-18">
+<img loading="lazy" src="assets/previews/hover-18-500.webp" alt="hover-18">
+<video loop muted playsinline preload="none" data-src="assets/previews/hover-18-650.webm"></video>
+<div class="meta"><b>hover-18</b><span>Hover · Hover Effect</span></div></article><article class="card" data-cat="Hover" data-id="hover-19">
+<img loading="lazy" src="assets/previews/hover-19-500.webp" alt="hover-19">
+<video loop muted playsinline preload="none" data-src="assets/previews/hover-19-650.webm"></video>
+<div class="meta"><b>hover-19</b><span>Hover · Hover Effect</span></div></article><article class="card" data-cat="Hover" data-id="hover-20">
+<img loading="lazy" src="assets/previews/hover-20-500.webp" alt="hover-20">
+<video loop muted playsinline preload="none" data-src="assets/previews/hover-20-650.webm"></video>
+<div class="meta"><b>hover-20</b><span>Hover · Hover Effect</span></div></article><article class="card" data-cat="Hover" data-id="hover-21">
+<img loading="lazy" src="assets/previews/hover-21-500.webp" alt="hover-21">
+<video loop muted playsinline preload="none" data-src="assets/previews/hover-21-650.webm"></video>
+<div class="meta"><b>hover-21</b><span>Hover · Hover Effect</span></div></article><article class="card" data-cat="Hover" data-id="hover-22">
+<img loading="lazy" src="assets/previews/hover-22-500.webp" alt="hover-22">
+<video loop muted playsinline preload="none" data-src="assets/previews/hover-22-650.webm"></video>
+<div class="meta"><b>hover-22</b><span>Hover · Hover Effect</span></div></article><article class="card" data-cat="Hover" data-id="hover-23">
+<img loading="lazy" src="assets/previews/hover-23-500.webp" alt="hover-23">
+<video loop muted playsinline preload="none" data-src="assets/previews/hover-23-650.webm"></video>
+<div class="meta"><b>hover-23</b><span>Hover · Hover Effect</span></div></article><article class="card" data-cat="Hover" data-id="hover-3">
+<img loading="lazy" src="assets/previews/hover-3-500.webp" alt="hover-3">
+<video loop muted playsinline preload="none" data-src="assets/previews/hover-3-650.webm"></video>
+<div class="meta"><b>hover-3</b><span>Hover · Hover Effect</span></div></article><article class="card" data-cat="Hover" data-id="hover-4">
+<img loading="lazy" src="assets/previews/hover-4-500.webp" alt="hover-4">
+<video loop muted playsinline preload="none" data-src="assets/previews/hover-4-650.webm"></video>
+<div class="meta"><b>hover-4</b><span>Hover · Hover Effect</span></div></article><article class="card" data-cat="Hover" data-id="hover-5">
+<img loading="lazy" src="assets/previews/hover-5-500.webp" alt="hover-5">
+<video loop muted playsinline preload="none" data-src="assets/previews/hover-5-650.webm"></video>
+<div class="meta"><b>hover-5</b><span>Hover · Hover Effect</span></div></article><article class="card" data-cat="Hover" data-id="hover-7">
+<img loading="lazy" src="assets/previews/hover-7-500.webp" alt="hover-7">
+<video loop muted playsinline preload="none" data-src="assets/previews/hover-7-650.webm"></video>
+<div class="meta"><b>hover-7</b><span>Hover · Hover Effect</span></div></article><article class="card" data-cat="Hover" data-id="hover-9">
+<img loading="lazy" src="assets/previews/hover-9-500.webp" alt="hover-9">
+<video loop muted playsinline preload="none" data-src="assets/previews/hover-9-650.webm"></video>
+<div class="meta"><b>hover-9</b><span>Hover · Hover Effect</span></div></article><article class="card" data-cat="Menus" data-id="menu-1">
+<img loading="lazy" src="assets/previews/menu-1-500.webp" alt="menu-1">
+<video loop muted playsinline preload="none" data-src="assets/previews/menu-1-650.webm"></video>
+<div class="meta"><b>menu-1</b><span>Menus · Navigation Menu</span></div></article><article class="card" data-cat="Menus" data-id="menu-10">
+<img loading="lazy" src="assets/previews/menu-10-500.webp" alt="menu-10">
+<video loop muted playsinline preload="none" data-src="assets/previews/menu-10-650.webm"></video>
+<div class="meta"><b>menu-10</b><span>Menus · Navigation Menu</span></div></article><article class="card" data-cat="Menus" data-id="menu-14">
+<img loading="lazy" src="assets/previews/menu-14-500.webp" alt="menu-14">
+<video loop muted playsinline preload="none" data-src="assets/previews/menu-14-650.webm"></video>
+<div class="meta"><b>menu-14</b><span>Menus · Navigation Menu</span></div></article><article class="card" data-cat="Menus" data-id="menu-15">
+<img loading="lazy" src="assets/previews/menu-15-500.webp" alt="menu-15">
+<video loop muted playsinline preload="none" data-src="assets/previews/menu-15-650.webm"></video>
+<div class="meta"><b>menu-15</b><span>Menus · Navigation Menu</span></div></article><article class="card" data-cat="Menus" data-id="menu-17">
+<img loading="lazy" src="assets/previews/menu-17-500.webp" alt="menu-17">
+<video loop muted playsinline preload="none" data-src="assets/previews/menu-17-650.webm"></video>
+<div class="meta"><b>menu-17</b><span>Menus · Navigation Menu</span></div></article><article class="card" data-cat="Menus" data-id="menu-18">
+<img loading="lazy" src="assets/previews/menu-18-500.webp" alt="menu-18">
+<video loop muted playsinline preload="none" data-src="assets/previews/menu-18-650.webm"></video>
+<div class="meta"><b>menu-18</b><span>Menus · Navigation Menu</span></div></article><article class="card" data-cat="Menus" data-id="menu-19">
+<img loading="lazy" src="assets/previews/menu-19-500.webp" alt="menu-19">
+<video loop muted playsinline preload="none" data-src="assets/previews/menu-19-650.webm"></video>
+<div class="meta"><b>menu-19</b><span>Menus · Navigation Menu</span></div></article><article class="card" data-cat="Menus" data-id="menu-2">
+<img loading="lazy" src="assets/previews/menu-2-500.webp" alt="menu-2">
+<video loop muted playsinline preload="none" data-src="assets/previews/menu-2-650.webm"></video>
+<div class="meta"><b>menu-2</b><span>Menus · Navigation Menu</span></div></article><article class="card" data-cat="Menus" data-id="menu-20">
+<img loading="lazy" src="assets/previews/menu-20-500.webp" alt="menu-20">
+<video loop muted playsinline preload="none" data-src="assets/previews/menu-20-650.webm"></video>
+<div class="meta"><b>menu-20</b><span>Menus · Navigation Menu</span></div></article><article class="card" data-cat="Menus" data-id="menu-21">
+<img loading="lazy" src="assets/previews/menu-21-500.webp" alt="menu-21">
+<video loop muted playsinline preload="none" data-src="assets/previews/menu-21-650.webm"></video>
+<div class="meta"><b>menu-21</b><span>Menus · Navigation Menu</span></div></article><article class="card" data-cat="Menus" data-id="menu-22">
+<img loading="lazy" src="assets/previews/menu-22-500.webp" alt="menu-22">
+<video loop muted playsinline preload="none" data-src="assets/previews/menu-22-650.webm"></video>
+<div class="meta"><b>menu-22</b><span>Menus · Navigation Menu</span></div></article><article class="card" data-cat="Menus" data-id="menu-23">
+<img loading="lazy" src="assets/previews/menu-23-500.webp" alt="menu-23">
+<video loop muted playsinline preload="none" data-src="assets/previews/menu-23-650.webm"></video>
+<div class="meta"><b>menu-23</b><span>Menus · Navigation Menu</span></div></article><article class="card" data-cat="Menus" data-id="menu-3">
+<img loading="lazy" src="assets/previews/menu-3-500.webp" alt="menu-3">
+<video loop muted playsinline preload="none" data-src="assets/previews/menu-3-650.webm"></video>
+<div class="meta"><b>menu-3</b><span>Menus · Navigation Menu</span></div></article><article class="card" data-cat="Menus" data-id="menu-4">
+<img loading="lazy" src="assets/previews/menu-4-500.webp" alt="menu-4">
+<video loop muted playsinline preload="none" data-src="assets/previews/menu-4-650.webm"></video>
+<div class="meta"><b>menu-4</b><span>Menus · Navigation Menu</span></div></article><article class="card" data-cat="Menus" data-id="menu-5">
+<img loading="lazy" src="assets/previews/menu-5-500.webp" alt="menu-5">
+<video loop muted playsinline preload="none" data-src="assets/previews/menu-5-650.webm"></video>
+<div class="meta"><b>menu-5</b><span>Menus · Navigation Menu</span></div></article><article class="card" data-cat="Menus" data-id="menu-6">
+<img loading="lazy" src="assets/previews/menu-6-500.webp" alt="menu-6">
+<video loop muted playsinline preload="none" data-src="assets/previews/menu-6-650.webm"></video>
+<div class="meta"><b>menu-6</b><span>Menus · Navigation Menu</span></div></article><article class="card" data-cat="Menus" data-id="menu-7">
+<img loading="lazy" src="assets/previews/menu-7-500.webp" alt="menu-7">
+<video loop muted playsinline preload="none" data-src="assets/previews/menu-7-650.webm"></video>
+<div class="meta"><b>menu-7</b><span>Menus · Navigation Menu</span></div></article><article class="card" data-cat="Menus" data-id="menu-8">
+<img loading="lazy" src="assets/previews/menu-8-500.webp" alt="menu-8">
+<video loop muted playsinline preload="none" data-src="assets/previews/menu-8-650.webm"></video>
+<div class="meta"><b>menu-8</b><span>Menus · Navigation Menu</span></div></article><article class="card" data-cat="Mouse" data-id="mouse-1">
+<img loading="lazy" src="assets/previews/mouse-1-500.webp" alt="mouse-1">
+<video loop muted playsinline preload="none" data-src="assets/previews/mouse-1-650.webm"></video>
+<div class="meta"><b>mouse-1</b><span>Mouse · Mouse Effect</span></div></article><article class="card" data-cat="Mouse" data-id="mouse-10">
+<img loading="lazy" src="assets/previews/mouse-10-500.webp" alt="mouse-10">
+<video loop muted playsinline preload="none" data-src="assets/previews/mouse-10-650.webm"></video>
+<div class="meta"><b>mouse-10</b><span>Mouse · Mouse Effect</span></div></article><article class="card" data-cat="Mouse" data-id="mouse-11">
+<img loading="lazy" src="assets/previews/mouse-11-500.webp" alt="mouse-11">
+<video loop muted playsinline preload="none" data-src="assets/previews/mouse-11-650.webm"></video>
+<div class="meta"><b>mouse-11</b><span>Mouse · Mouse Effect</span></div></article><article class="card" data-cat="Mouse" data-id="mouse-12">
+<img loading="lazy" src="assets/previews/mouse-12-500.webp" alt="mouse-12">
+<video loop muted playsinline preload="none" data-src="assets/previews/mouse-12-650.webm"></video>
+<div class="meta"><b>mouse-12</b><span>Mouse · Mouse Effect</span></div></article><article class="card" data-cat="Mouse" data-id="mouse-15">
+<img loading="lazy" src="assets/previews/mouse-15-500.webp" alt="mouse-15">
+<video loop muted playsinline preload="none" data-src="assets/previews/mouse-15-650.webm"></video>
+<div class="meta"><b>mouse-15</b><span>Mouse · Mouse Effect</span></div></article><article class="card" data-cat="Mouse" data-id="mouse-16">
+<img loading="lazy" src="assets/previews/mouse-16-500.webp" alt="mouse-16">
+<video loop muted playsinline preload="none" data-src="assets/previews/mouse-16-650.webm"></video>
+<div class="meta"><b>mouse-16</b><span>Mouse · Mouse Effect</span></div></article><article class="card" data-cat="Mouse" data-id="mouse-18">
+<img loading="lazy" src="assets/previews/mouse-18-500.webp" alt="mouse-18">
+<video loop muted playsinline preload="none" data-src="assets/previews/mouse-18-650.webm"></video>
+<div class="meta"><b>mouse-18</b><span>Mouse · Mouse Effect</span></div></article><article class="card" data-cat="Mouse" data-id="mouse-19">
+<img loading="lazy" src="assets/previews/mouse-19-500.webp" alt="mouse-19">
+<video loop muted playsinline preload="none" data-src="assets/previews/mouse-19-650.webm"></video>
+<div class="meta"><b>mouse-19</b><span>Mouse · Mouse Animation</span></div></article><article class="card" data-cat="Mouse" data-id="mouse-2">
+<img loading="lazy" src="assets/previews/mouse-2-500.webp" alt="mouse-2">
+<video loop muted playsinline preload="none" data-src="assets/previews/mouse-2-650.webm"></video>
+<div class="meta"><b>mouse-2</b><span>Mouse · Mouse Effect</span></div></article><article class="card" data-cat="Mouse" data-id="mouse-20">
+<img loading="lazy" src="assets/previews/mouse-20-500.webp" alt="mouse-20">
+<video loop muted playsinline preload="none" data-src="assets/previews/mouse-20-650.webm"></video>
+<div class="meta"><b>mouse-20</b><span>Mouse · Mouse Effect</span></div></article><article class="card" data-cat="Mouse" data-id="mouse-21">
+<img loading="lazy" src="assets/previews/mouse-21-500.webp" alt="mouse-21">
+<video loop muted playsinline preload="none" data-src="assets/previews/mouse-21-650.webm"></video>
+<div class="meta"><b>mouse-21</b><span>Mouse · Mouse Effects</span></div></article><article class="card" data-cat="Mouse" data-id="mouse-3">
+<img loading="lazy" src="assets/previews/mouse-3-500.webp" alt="mouse-3">
+<video loop muted playsinline preload="none" data-src="assets/previews/mouse-3-650.webm"></video>
+<div class="meta"><b>mouse-3</b><span>Mouse · Mouse Effect</span></div></article><article class="card" data-cat="Mouse" data-id="mouse-4">
+<img loading="lazy" src="assets/previews/mouse-4-500.webp" alt="mouse-4">
+<video loop muted playsinline preload="none" data-src="assets/previews/mouse-4-650.webm"></video>
+<div class="meta"><b>mouse-4</b><span>Mouse · Mouse Effect</span></div></article><article class="card" data-cat="Mouse" data-id="mouse-5">
+<img loading="lazy" src="assets/previews/mouse-5-500.webp" alt="mouse-5">
+<video loop muted playsinline preload="none" data-src="assets/previews/mouse-5-650.webm"></video>
+<div class="meta"><b>mouse-5</b><span>Mouse · Mouse Effect</span></div></article><article class="card" data-cat="Mouse" data-id="mouse-6">
+<img loading="lazy" src="assets/previews/mouse-6-500.webp" alt="mouse-6">
+<video loop muted playsinline preload="none" data-src="assets/previews/mouse-6-650.webm"></video>
+<div class="meta"><b>mouse-6</b><span>Mouse · Mouse Effect</span></div></article><article class="card" data-cat="Mouse" data-id="mouse-7">
+<img loading="lazy" src="assets/previews/mouse-7-500.webp" alt="mouse-7">
+<video loop muted playsinline preload="none" data-src="assets/previews/mouse-7-650.webm"></video>
+<div class="meta"><b>mouse-7</b><span>Mouse · Mouse Effect</span></div></article><article class="card" data-cat="Mouse" data-id="mouse-8">
+<img loading="lazy" src="assets/previews/mouse-8-500.webp" alt="mouse-8">
+<video loop muted playsinline preload="none" data-src="assets/previews/mouse-8-650.webm"></video>
+<div class="meta"><b>mouse-8</b><span>Mouse · Mouse Effect</span></div></article><article class="card" data-cat="Mouse" data-id="mouse-9">
+<img loading="lazy" src="assets/previews/mouse-9-500.webp" alt="mouse-9">
+<video loop muted playsinline preload="none" data-src="assets/previews/mouse-9-650.webm"></video>
+<div class="meta"><b>mouse-9</b><span>Mouse · Mouse Effect</span></div></article><article class="card" data-cat="Page Transitions" data-id="pegetr-1">
+<img loading="lazy" src="assets/previews/pegetr-1-500.webp" alt="pegetr-1">
+<video loop muted playsinline preload="none" data-src="assets/previews/pegetr-1-650.webm"></video>
+<div class="meta"><b>pegetr-1</b><span>Page Transitions · Page Transition</span></div></article><article class="card" data-cat="Page Transitions" data-id="pegetr-10">
+<img loading="lazy" src="assets/previews/pegetr-10-500.webp" alt="pegetr-10">
+<video loop muted playsinline preload="none" data-src="assets/previews/pegetr-10-650.webm"></video>
+<div class="meta"><b>pegetr-10</b><span>Page Transitions · Page Transition</span></div></article><article class="card" data-cat="Page Transitions" data-id="pegetr-11">
+<img loading="lazy" src="assets/previews/pegetr-11-500.webp" alt="pegetr-11">
+<video loop muted playsinline preload="none" data-src="assets/previews/pegetr-11-650.webm"></video>
+<div class="meta"><b>pegetr-11</b><span>Page Transitions · Page Transition</span></div></article><article class="card" data-cat="Page Transitions" data-id="pegetr-12">
+<img loading="lazy" src="assets/previews/pegetr-12-500.webp" alt="pegetr-12">
+<video loop muted playsinline preload="none" data-src="assets/previews/pegetr-12-650.webm"></video>
+<div class="meta"><b>pegetr-12</b><span>Page Transitions · Page Transition</span></div></article><article class="card" data-cat="Page Transitions" data-id="pegetr-13">
+<img loading="lazy" src="assets/previews/pegetr-13-500.webp" alt="pegetr-13">
+<video loop muted playsinline preload="none" data-src="assets/previews/pegetr-13-650.webm"></video>
+<div class="meta"><b>pegetr-13</b><span>Page Transitions · Page Transition</span></div></article><article class="card" data-cat="Page Transitions" data-id="pegetr-14">
+<img loading="lazy" src="assets/previews/pegetr-14-500.webp" alt="pegetr-14">
+<video loop muted playsinline preload="none" data-src="assets/previews/pegetr-14-650.webm"></video>
+<div class="meta"><b>pegetr-14</b><span>Page Transitions · Page Transition</span></div></article><article class="card" data-cat="Page Transitions" data-id="pegetr-15">
+<img loading="lazy" src="assets/previews/pegetr-15-500.webp" alt="pegetr-15">
+<video loop muted playsinline preload="none" data-src="assets/previews/pegetr-15-650.webm"></video>
+<div class="meta"><b>pegetr-15</b><span>Page Transitions · Page Transition</span></div></article><article class="card" data-cat="Page Transitions" data-id="pegetr-16">
+<img loading="lazy" src="assets/previews/pegetr-16-500.webp" alt="pegetr-16">
+<video loop muted playsinline preload="none" data-src="assets/previews/pegetr-16-650.webm"></video>
+<div class="meta"><b>pegetr-16</b><span>Page Transitions · Page Transition</span></div></article><article class="card" data-cat="Page Transitions" data-id="pegetr-17">
+<img loading="lazy" src="assets/previews/pegetr-17-500.webp" alt="pegetr-17">
+<video loop muted playsinline preload="none" data-src="assets/previews/pegetr-17-650.webm"></video>
+<div class="meta"><b>pegetr-17</b><span>Page Transitions · Page Transition</span></div></article><article class="card" data-cat="Page Transitions" data-id="pegetr-18">
+<img loading="lazy" src="assets/previews/pegetr-18-500.webp" alt="pegetr-18">
+<video loop muted playsinline preload="none" data-src="assets/previews/pegetr-18-650.webm"></video>
+<div class="meta"><b>pegetr-18</b><span>Page Transitions · Page Transition</span></div></article><article class="card" data-cat="Page Transitions" data-id="pegetr-3">
+<img loading="lazy" src="assets/previews/pegetr-3-500.webp" alt="pegetr-3">
+<video loop muted playsinline preload="none" data-src="assets/previews/pegetr-3-650.webm"></video>
+<div class="meta"><b>pegetr-3</b><span>Page Transitions · Page Transition</span></div></article><article class="card" data-cat="Page Transitions" data-id="pegetr-4">
+<img loading="lazy" src="assets/previews/pegetr-4-500.webp" alt="pegetr-4">
+<video loop muted playsinline preload="none" data-src="assets/previews/pegetr-4-650.webm"></video>
+<div class="meta"><b>pegetr-4</b><span>Page Transitions · Page Transition</span></div></article><article class="card" data-cat="Page Transitions" data-id="pegetr-6">
+<img loading="lazy" src="assets/previews/pegetr-6-500.webp" alt="pegetr-6">
+<video loop muted playsinline preload="none" data-src="assets/previews/pegetr-6-650.webm"></video>
+<div class="meta"><b>pegetr-6</b><span>Page Transitions · Page Transition</span></div></article><article class="card" data-cat="Page Transitions" data-id="pegetr-7">
+<img loading="lazy" src="assets/previews/pegetr-7-500.webp" alt="pegetr-7">
+<video loop muted playsinline preload="none" data-src="assets/previews/pegetr-7-650.webm"></video>
+<div class="meta"><b>pegetr-7</b><span>Page Transitions · Page Transition</span></div></article><article class="card" data-cat="Page Transitions" data-id="pegetr-8">
+<img loading="lazy" src="assets/previews/pegetr-8-500.webp" alt="pegetr-8">
+<video loop muted playsinline preload="none" data-src="assets/previews/pegetr-8-650.webm"></video>
+<div class="meta"><b>pegetr-8</b><span>Page Transitions · Page Transition</span></div></article><article class="card" data-cat="Physics" data-id="physic-1">
+<img loading="lazy" src="assets/previews/physic-1-500.webp" alt="physic-1">
+<video loop muted playsinline preload="none" data-src="assets/previews/physic-1-650.webm"></video>
+<div class="meta"><b>physic-1</b><span>Physics · Physics Effect</span></div></article><article class="card" data-cat="Physics" data-id="physic-10">
+<img loading="lazy" src="assets/previews/physic-10-500.webp" alt="physic-10">
+<video loop muted playsinline preload="none" data-src="assets/previews/physic-10-650.webm"></video>
+<div class="meta"><b>physic-10</b><span>Physics · Physics Effect</span></div></article><article class="card" data-cat="Physics" data-id="physic-2">
+<img loading="lazy" src="assets/previews/physic-2-500.webp" alt="physic-2">
+<video loop muted playsinline preload="none" data-src="assets/previews/physic-2-650.webm"></video>
+<div class="meta"><b>physic-2</b><span>Physics · Physics Effect</span></div></article><article class="card" data-cat="Physics" data-id="physic-3">
+<img loading="lazy" src="assets/previews/physic-3-500.webp" alt="physic-3">
+<video loop muted playsinline preload="none" data-src="assets/previews/physic-3-650.webm"></video>
+<div class="meta"><b>physic-3</b><span>Physics · Physics Effect</span></div></article><article class="card" data-cat="Physics" data-id="physic-4">
+<img loading="lazy" src="assets/previews/physic-4-500.webp" alt="physic-4">
+<video loop muted playsinline preload="none" data-src="assets/previews/physic-4-650.webm"></video>
+<div class="meta"><b>physic-4</b><span>Physics · Physics Effect</span></div></article><article class="card" data-cat="Physics" data-id="physic-5">
+<img loading="lazy" src="assets/previews/physic-5-500.webp" alt="physic-5">
+<video loop muted playsinline preload="none" data-src="assets/previews/physic-5-650.webm"></video>
+<div class="meta"><b>physic-5</b><span>Physics · Physics Effect</span></div></article><article class="card" data-cat="Physics" data-id="physic-7">
+<img loading="lazy" src="assets/previews/physic-7-500.webp" alt="physic-7">
+<video loop muted playsinline preload="none" data-src="assets/previews/physic-7-650.webm"></video>
+<div class="meta"><b>physic-7</b><span>Physics · Physics Effect</span></div></article><article class="card" data-cat="Physics" data-id="physic-8">
+<img loading="lazy" src="assets/previews/physic-8-500.webp" alt="physic-8">
+<video loop muted playsinline preload="none" data-src="assets/previews/physic-8-650.webm"></video>
+<div class="meta"><b>physic-8</b><span>Physics · Physics Effect</span></div></article><article class="card" data-cat="Physics" data-id="physic-9">
+<img loading="lazy" src="assets/previews/physic-9-500.webp" alt="physic-9">
+<video loop muted playsinline preload="none" data-src="assets/previews/physic-9-650.webm"></video>
+<div class="meta"><b>physic-9</b><span>Physics · Physics Effect</span></div></article><article class="card" data-cat="SVG" data-id="svg-1">
+<img loading="lazy" src="assets/previews/svg-1-500.webp" alt="svg-1">
+<video loop muted playsinline preload="none" data-src="assets/previews/svg-1-650.webm"></video>
+<div class="meta"><b>svg-1</b><span>SVG · SVG Animation</span></div></article><article class="card" data-cat="SVG" data-id="svg-11">
+<img loading="lazy" src="assets/previews/svg-11-500.webp" alt="svg-11">
+<video loop muted playsinline preload="none" data-src="assets/previews/svg-11-650.webm"></video>
+<div class="meta"><b>svg-11</b><span>SVG · SVG Animation</span></div></article><article class="card" data-cat="SVG" data-id="svg-12">
+<img loading="lazy" src="assets/previews/svg-12-500.webp" alt="svg-12">
+<video loop muted playsinline preload="none" data-src="assets/previews/svg-12-650.webm"></video>
+<div class="meta"><b>svg-12</b><span>SVG · SVG Animation</span></div></article><article class="card" data-cat="SVG" data-id="svg-13">
+<img loading="lazy" src="assets/previews/svg-13-500.webp" alt="svg-13">
+<video loop muted playsinline preload="none" data-src="assets/previews/svg-13-650.webm"></video>
+<div class="meta"><b>svg-13</b><span>SVG · SVG Animation</span></div></article><article class="card" data-cat="SVG" data-id="svg-2">
+<img loading="lazy" src="assets/previews/svg-2-500.webp" alt="svg-2">
+<video loop muted playsinline preload="none" data-src="assets/previews/svg-2-650.webm"></video>
+<div class="meta"><b>svg-2</b><span>SVG · SVG Animation</span></div></article><article class="card" data-cat="SVG" data-id="svg-4">
+<img loading="lazy" src="assets/previews/svg-4-500.webp" alt="svg-4">
+<video loop muted playsinline preload="none" data-src="assets/previews/svg-4-650.webm"></video>
+<div class="meta"><b>svg-4</b><span>SVG · SVG Animation</span></div></article><article class="card" data-cat="SVG" data-id="svg-5">
+<img loading="lazy" src="assets/previews/svg-5-500.webp" alt="svg-5">
+<video loop muted playsinline preload="none" data-src="assets/previews/svg-5-650.webm"></video>
+<div class="meta"><b>svg-5</b><span>SVG · SVG Animation</span></div></article><article class="card" data-cat="SVG" data-id="svg-6">
+<img loading="lazy" src="assets/previews/svg-6-500.webp" alt="svg-6">
+<video loop muted playsinline preload="none" data-src="assets/previews/svg-6-650.webm"></video>
+<div class="meta"><b>svg-6</b><span>SVG · SVG Animation</span></div></article><article class="card" data-cat="SVG" data-id="svg-7">
+<img loading="lazy" src="assets/previews/svg-7-500.webp" alt="svg-7">
+<video loop muted playsinline preload="none" data-src="assets/previews/svg-7-650.webm"></video>
+<div class="meta"><b>svg-7</b><span>SVG · SVG Animation</span></div></article><article class="card" data-cat="SVG" data-id="svg-8">
+<img loading="lazy" src="assets/previews/svg-8-500.webp" alt="svg-8">
+<video loop muted playsinline preload="none" data-src="assets/previews/svg-8-650.webm"></video>
+<div class="meta"><b>svg-8</b><span>SVG · SVG Animation</span></div></article><article class="card" data-cat="Scroll" data-id="scroll-1">
+<img loading="lazy" src="assets/previews/scroll-1-500.webp" alt="scroll-1">
+<video loop muted playsinline preload="none" data-src="assets/previews/scroll-1-650.webm"></video>
+<div class="meta"><b>scroll-1</b><span>Scroll · Scroll Animation</span></div></article><article class="card" data-cat="Scroll" data-id="scroll-10">
+<img loading="lazy" src="assets/previews/scroll-10-500.webp" alt="scroll-10">
+<video loop muted playsinline preload="none" data-src="assets/previews/scroll-10-650.webm"></video>
+<div class="meta"><b>scroll-10</b><span>Scroll · Scroll Animation</span></div></article><article class="card" data-cat="Scroll" data-id="scroll-11">
+<img loading="lazy" src="assets/previews/scroll-11-500.webp" alt="scroll-11">
+<video loop muted playsinline preload="none" data-src="assets/previews/scroll-11-650.webm"></video>
+<div class="meta"><b>scroll-11</b><span>Scroll · Scroll Animation</span></div></article><article class="card" data-cat="Scroll" data-id="scroll-12">
+<img loading="lazy" src="assets/previews/scroll-12-500.webp" alt="scroll-12">
+<video loop muted playsinline preload="none" data-src="assets/previews/scroll-12-650.webm"></video>
+<div class="meta"><b>scroll-12</b><span>Scroll · Scroll Animation</span></div></article><article class="card" data-cat="Scroll" data-id="scroll-13">
+<img loading="lazy" src="assets/previews/scroll-13-500.webp" alt="scroll-13">
+<video loop muted playsinline preload="none" data-src="assets/previews/scroll-13-650.webm"></video>
+<div class="meta"><b>scroll-13</b><span>Scroll · Scroll Animation</span></div></article><article class="card" data-cat="Scroll" data-id="scroll-14">
+<img loading="lazy" src="assets/previews/scroll-14-500.webp" alt="scroll-14">
+<video loop muted playsinline preload="none" data-src="assets/previews/scroll-14-650.webm"></video>
+<div class="meta"><b>scroll-14</b><span>Scroll · Scroll Animation</span></div></article><article class="card" data-cat="Scroll" data-id="scroll-15">
+<img loading="lazy" src="assets/previews/scroll-15-500.webp" alt="scroll-15">
+<video loop muted playsinline preload="none" data-src="assets/previews/scroll-15-650.webm"></video>
+<div class="meta"><b>scroll-15</b><span>Scroll · Scroll Animation</span></div></article><article class="card" data-cat="Scroll" data-id="scroll-16">
+<img loading="lazy" src="assets/previews/scroll-16-500.webp" alt="scroll-16">
+<video loop muted playsinline preload="none" data-src="assets/previews/scroll-16-650.webm"></video>
+<div class="meta"><b>scroll-16</b><span>Scroll · Scroll Animation</span></div></article><article class="card" data-cat="Scroll" data-id="scroll-17">
+<img loading="lazy" src="assets/previews/scroll-17-500.webp" alt="scroll-17">
+<video loop muted playsinline preload="none" data-src="assets/previews/scroll-17-650.webm"></video>
+<div class="meta"><b>scroll-17</b><span>Scroll · Scroll Animation</span></div></article><article class="card" data-cat="Scroll" data-id="scroll-18">
+<img loading="lazy" src="assets/previews/scroll-18-500.webp" alt="scroll-18">
+<video loop muted playsinline preload="none" data-src="assets/previews/scroll-18-650.webm"></video>
+<div class="meta"><b>scroll-18</b><span>Scroll · Scroll Animation</span></div></article><article class="card" data-cat="Scroll" data-id="scroll-19">
+<img loading="lazy" src="assets/previews/scroll-19-500.webp" alt="scroll-19">
+<video loop muted playsinline preload="none" data-src="assets/previews/scroll-19-650.webm"></video>
+<div class="meta"><b>scroll-19</b><span>Scroll · Scroll Animation</span></div></article><article class="card" data-cat="Scroll" data-id="scroll-2">
+<img loading="lazy" src="assets/previews/scroll-2-500.webp" alt="scroll-2">
+<video loop muted playsinline preload="none" data-src="assets/previews/scroll-2-650.webm"></video>
+<div class="meta"><b>scroll-2</b><span>Scroll · Scroll Animation</span></div></article><article class="card" data-cat="Scroll" data-id="scroll-20">
+<img loading="lazy" src="assets/previews/scroll-20-500.webp" alt="scroll-20">
+<video loop muted playsinline preload="none" data-src="assets/previews/scroll-20-650.webm"></video>
+<div class="meta"><b>scroll-20</b><span>Scroll · Scroll Animation</span></div></article><article class="card" data-cat="Scroll" data-id="scroll-21">
+<img loading="lazy" src="assets/previews/scroll-21-500.webp" alt="scroll-21">
+<video loop muted playsinline preload="none" data-src="assets/previews/scroll-21-650.webm"></video>
+<div class="meta"><b>scroll-21</b><span>Scroll · Scroll Animation</span></div></article><article class="card" data-cat="Scroll" data-id="scroll-22">
+<img loading="lazy" src="assets/previews/scroll-22-500.webp" alt="scroll-22">
+<video loop muted playsinline preload="none" data-src="assets/previews/scroll-22-650.webm"></video>
+<div class="meta"><b>scroll-22</b><span>Scroll · Scroll Animation</span></div></article><article class="card" data-cat="Scroll" data-id="scroll-23">
+<img loading="lazy" src="assets/previews/scroll-23-500.webp" alt="scroll-23">
+<video loop muted playsinline preload="none" data-src="assets/previews/scroll-23-650.webm"></video>
+<div class="meta"><b>scroll-23</b><span>Scroll · Scroll Animation</span></div></article><article class="card" data-cat="Scroll" data-id="scroll-24">
+<img loading="lazy" src="assets/previews/scroll-24-500.webp" alt="scroll-24">
+<video loop muted playsinline preload="none" data-src="assets/previews/scroll-24-650.webm"></video>
+<div class="meta"><b>scroll-24</b><span>Scroll · Scroll Animation</span></div></article><article class="card" data-cat="Scroll" data-id="scroll-26">
+<img loading="lazy" src="assets/previews/scroll-26-500.webp" alt="scroll-26">
+<video loop muted playsinline preload="none" data-src="assets/previews/scroll-26-650.webm"></video>
+<div class="meta"><b>scroll-26</b><span>Scroll · Scroll Animation</span></div></article><article class="card" data-cat="Scroll" data-id="scroll-27">
+<img loading="lazy" src="assets/previews/scroll-27-500.webp" alt="scroll-27">
+<video loop muted playsinline preload="none" data-src="assets/previews/scroll-27-650.webm"></video>
+<div class="meta"><b>scroll-27</b><span>Scroll · Scroll Animation</span></div></article><article class="card" data-cat="Scroll" data-id="scroll-28">
+<img loading="lazy" src="assets/previews/scroll-28-500.webp" alt="scroll-28">
+<video loop muted playsinline preload="none" data-src="assets/previews/scroll-28-650.webm"></video>
+<div class="meta"><b>scroll-28</b><span>Scroll · Scroll Animation</span></div></article><article class="card" data-cat="Scroll" data-id="scroll-29">
+<img loading="lazy" src="assets/previews/scroll-29-500.webp" alt="scroll-29">
+<video loop muted playsinline preload="none" data-src="assets/previews/scroll-29-650.webm"></video>
+<div class="meta"><b>scroll-29</b><span>Scroll · Scroll Animation</span></div></article><article class="card" data-cat="Scroll" data-id="scroll-3">
+<img loading="lazy" src="assets/previews/scroll-3-500.webp" alt="scroll-3">
+<video loop muted playsinline preload="none" data-src="assets/previews/scroll-3-650.webm"></video>
+<div class="meta"><b>scroll-3</b><span>Scroll · Scroll Animation</span></div></article><article class="card" data-cat="Scroll" data-id="scroll-30">
+<img loading="lazy" src="assets/previews/scroll-30-500.webp" alt="scroll-30">
+<video loop muted playsinline preload="none" data-src="assets/previews/scroll-30-650.webm"></video>
+<div class="meta"><b>scroll-30</b><span>Scroll · Scroll Animation</span></div></article><article class="card" data-cat="Scroll" data-id="scroll-31">
+<img loading="lazy" src="assets/previews/scroll-31-500.webp" alt="scroll-31">
+<video loop muted playsinline preload="none" data-src="assets/previews/scroll-31-650.webm"></video>
+<div class="meta"><b>scroll-31</b><span>Scroll · Scroll Animation</span></div></article><article class="card" data-cat="Scroll" data-id="scroll-32n">
+<img loading="lazy" src="assets/previews/scroll-32n-500.webp" alt="scroll-32n">
+<video loop muted playsinline preload="none" data-src="assets/previews/scroll-32n-650.webm"></video>
+<div class="meta"><b>scroll-32n</b><span>Scroll · Scroll Animation</span></div></article><article class="card" data-cat="Scroll" data-id="scroll-33">
+<img loading="lazy" src="assets/previews/scroll-33-500.webp" alt="scroll-33">
+<video loop muted playsinline preload="none" data-src="assets/previews/scroll-33-650.webm"></video>
+<div class="meta"><b>scroll-33</b><span>Scroll · Scroll Animation</span></div></article><article class="card" data-cat="Scroll" data-id="scroll-34">
+<img loading="lazy" src="assets/previews/scroll-34-500.webp" alt="scroll-34">
+<video loop muted playsinline preload="none" data-src="assets/previews/scroll-34-650.webm"></video>
+<div class="meta"><b>scroll-34</b><span>Scroll · Scroll Animation</span></div></article><article class="card" data-cat="Scroll" data-id="scroll-35">
+<img loading="lazy" src="assets/previews/scroll-35-500.webp" alt="scroll-35">
+<video loop muted playsinline preload="none" data-src="assets/previews/scroll-35-650.webm"></video>
+<div class="meta"><b>scroll-35</b><span>Scroll · Scroll Animation</span></div></article><article class="card" data-cat="Scroll" data-id="scroll-36n">
+<img loading="lazy" src="assets/previews/scroll-36n-500.webp" alt="scroll-36n">
+<video loop muted playsinline preload="none" data-src="assets/previews/scroll-36n-650.webm"></video>
+<div class="meta"><b>scroll-36n</b><span>Scroll · Scroll Animation</span></div></article><article class="card" data-cat="Scroll" data-id="scroll-37">
+<img loading="lazy" src="assets/previews/scroll-37-500.webp" alt="scroll-37">
+<video loop muted playsinline preload="none" data-src="assets/previews/scroll-37-650.webm"></video>
+<div class="meta"><b>scroll-37</b><span>Scroll · Scroll Animation</span></div></article><article class="card" data-cat="Scroll" data-id="scroll-38">
+<img loading="lazy" src="assets/previews/scroll-38-500.webp" alt="scroll-38">
+<video loop muted playsinline preload="none" data-src="assets/previews/scroll-38-650.webm"></video>
+<div class="meta"><b>scroll-38</b><span>Scroll · Scroll Animation</span></div></article><article class="card" data-cat="Scroll" data-id="scroll-39">
+<img loading="lazy" src="assets/previews/scroll-39-500.webp" alt="scroll-39">
+<video loop muted playsinline preload="none" data-src="assets/previews/scroll-39-650.webm"></video>
+<div class="meta"><b>scroll-39</b><span>Scroll · Scroll Animation</span></div></article><article class="card" data-cat="Scroll" data-id="scroll-4">
+<img loading="lazy" src="assets/previews/scroll-4-500.webp" alt="scroll-4">
+<video loop muted playsinline preload="none" data-src="assets/previews/scroll-4-650.webm"></video>
+<div class="meta"><b>scroll-4</b><span>Scroll · Scroll Animation</span></div></article><article class="card" data-cat="Scroll" data-id="scroll-40">
+<img loading="lazy" src="assets/previews/scroll-40-500.webp" alt="scroll-40">
+<video loop muted playsinline preload="none" data-src="assets/previews/scroll-40-650.webm"></video>
+<div class="meta"><b>scroll-40</b><span>Scroll · Scroll Animation</span></div></article><article class="card" data-cat="Scroll" data-id="scroll-41">
+<img loading="lazy" src="assets/previews/scroll-41-500.webp" alt="scroll-41">
+<video loop muted playsinline preload="none" data-src="assets/previews/scroll-41-650.webm"></video>
+<div class="meta"><b>scroll-41</b><span>Scroll · Scroll Animation</span></div></article><article class="card" data-cat="Scroll" data-id="scroll-42">
+<img loading="lazy" src="assets/previews/scroll-42-500.webp" alt="scroll-42">
+<video loop muted playsinline preload="none" data-src="assets/previews/scroll-42-650.webm"></video>
+<div class="meta"><b>scroll-42</b><span>Scroll · Scroll Animation</span></div></article><article class="card" data-cat="Scroll" data-id="scroll-43">
+<img loading="lazy" src="assets/previews/scroll-43-500.webp" alt="scroll-43">
+<video loop muted playsinline preload="none" data-src="assets/previews/scroll-43-650.webm"></video>
+<div class="meta"><b>scroll-43</b><span>Scroll · Scroll Animation</span></div></article><article class="card" data-cat="Scroll" data-id="scroll-44">
+<img loading="lazy" src="assets/previews/scroll-44-500.webp" alt="scroll-44">
+<video loop muted playsinline preload="none" data-src="assets/previews/scroll-44-650.webm"></video>
+<div class="meta"><b>scroll-44</b><span>Scroll · Scroll Animation</span></div></article><article class="card" data-cat="Scroll" data-id="scroll-45">
+<img loading="lazy" src="assets/previews/scroll-45-500.webp" alt="scroll-45">
+<video loop muted playsinline preload="none" data-src="assets/previews/scroll-45-650.webm"></video>
+<div class="meta"><b>scroll-45</b><span>Scroll · Scroll Animation</span></div></article><article class="card" data-cat="Scroll" data-id="scroll-46">
+<img loading="lazy" src="assets/previews/scroll-46-500.webp" alt="scroll-46">
+<video loop muted playsinline preload="none" data-src="assets/previews/scroll-46-650.webm"></video>
+<div class="meta"><b>scroll-46</b><span>Scroll · Scroll Animation</span></div></article><article class="card" data-cat="Scroll" data-id="scroll-47">
+<img loading="lazy" src="assets/previews/scroll-47-500.webp" alt="scroll-47">
+<video loop muted playsinline preload="none" data-src="assets/previews/scroll-47-650.webm"></video>
+<div class="meta"><b>scroll-47</b><span>Scroll · Scroll Animation</span></div></article><article class="card" data-cat="Scroll" data-id="scroll-48">
+<img loading="lazy" src="assets/previews/scroll-48-500.webp" alt="scroll-48">
+<video loop muted playsinline preload="none" data-src="assets/previews/scroll-48-650.webm"></video>
+<div class="meta"><b>scroll-48</b><span>Scroll · Scroll Animation</span></div></article><article class="card" data-cat="Scroll" data-id="scroll-49">
+<img loading="lazy" src="assets/previews/scroll-49-500.webp" alt="scroll-49">
+<video loop muted playsinline preload="none" data-src="assets/previews/scroll-49-650.webm"></video>
+<div class="meta"><b>scroll-49</b><span>Scroll · Scroll Animation</span></div></article><article class="card" data-cat="Scroll" data-id="scroll-5">
+<img loading="lazy" src="assets/previews/scroll-5-500.webp" alt="scroll-5">
+<video loop muted playsinline preload="none" data-src="assets/previews/scroll-5-650.webm"></video>
+<div class="meta"><b>scroll-5</b><span>Scroll · Scroll Animation</span></div></article><article class="card" data-cat="Scroll" data-id="scroll-50">
+<img loading="lazy" src="assets/previews/scroll-50-500.webp" alt="scroll-50">
+<video loop muted playsinline preload="none" data-src="assets/previews/scroll-50-650.webm"></video>
+<div class="meta"><b>scroll-50</b><span>Scroll · Scroll Animation</span></div></article><article class="card" data-cat="Scroll" data-id="scroll-51">
+<img loading="lazy" src="assets/previews/scroll-51-500.webp" alt="scroll-51">
+<video loop muted playsinline preload="none" data-src="assets/previews/scroll-51-650.webm"></video>
+<div class="meta"><b>scroll-51</b><span>Scroll · Scroll Animation</span></div></article><article class="card" data-cat="Scroll" data-id="scroll-52">
+<img loading="lazy" src="assets/previews/scroll-52-500.webp" alt="scroll-52">
+<video loop muted playsinline preload="none" data-src="assets/previews/scroll-52-650.webm"></video>
+<div class="meta"><b>scroll-52</b><span>Scroll · Scroll Animation</span></div></article><article class="card" data-cat="Scroll" data-id="scroll-53">
+<img loading="lazy" src="assets/previews/scroll-53-500.webp" alt="scroll-53">
+<video loop muted playsinline preload="none" data-src="assets/previews/scroll-53-650.webm"></video>
+<div class="meta"><b>scroll-53</b><span>Scroll · Scroll Animation</span></div></article><article class="card" data-cat="Scroll" data-id="scroll-54">
+<img loading="lazy" src="assets/previews/scroll-54-500.webp" alt="scroll-54">
+<video loop muted playsinline preload="none" data-src="assets/previews/scroll-54-650.webm"></video>
+<div class="meta"><b>scroll-54</b><span>Scroll · Scroll Animation</span></div></article><article class="card" data-cat="Scroll" data-id="scroll-56">
+<img loading="lazy" src="assets/previews/scroll-56-500.webp" alt="scroll-56">
+<video loop muted playsinline preload="none" data-src="assets/previews/scroll-56-650.webm"></video>
+<div class="meta"><b>scroll-56</b><span>Scroll · Scroll Animation</span></div></article><article class="card" data-cat="Scroll" data-id="scroll-57">
+<img loading="lazy" src="assets/previews/scroll-57-500.webp" alt="scroll-57">
+<video loop muted playsinline preload="none" data-src="assets/previews/scroll-57-650.webm"></video>
+<div class="meta"><b>scroll-57</b><span>Scroll · Scroll Animation</span></div></article><article class="card" data-cat="Scroll" data-id="scroll-58">
+<img loading="lazy" src="assets/previews/scroll-58-500.webp" alt="scroll-58">
+<video loop muted playsinline preload="none" data-src="assets/previews/scroll-58-650.webm"></video>
+<div class="meta"><b>scroll-58</b><span>Scroll · Scroll Animation</span></div></article><article class="card" data-cat="Scroll" data-id="scroll-59">
+<img loading="lazy" src="assets/previews/scroll-59-500.webp" alt="scroll-59">
+<video loop muted playsinline preload="none" data-src="assets/previews/scroll-59-650.webm"></video>
+<div class="meta"><b>scroll-59</b><span>Scroll · Scroll Animation</span></div></article><article class="card" data-cat="Scroll" data-id="scroll-6">
+<img loading="lazy" src="assets/previews/scroll-6-500.webp" alt="scroll-6">
+<video loop muted playsinline preload="none" data-src="assets/previews/scroll-6-650.webm"></video>
+<div class="meta"><b>scroll-6</b><span>Scroll · Scroll Animation</span></div></article><article class="card" data-cat="Scroll" data-id="scroll-60">
+<img loading="lazy" src="assets/previews/scroll-60-500.webp" alt="scroll-60">
+<video loop muted playsinline preload="none" data-src="assets/previews/scroll-60-650.webm"></video>
+<div class="meta"><b>scroll-60</b><span>Scroll · Scroll Animation</span></div></article><article class="card" data-cat="Scroll" data-id="scroll-61">
+<img loading="lazy" src="assets/previews/scroll-61-500.webp" alt="scroll-61">
+<video loop muted playsinline preload="none" data-src="assets/previews/scroll-61-650.webm"></video>
+<div class="meta"><b>scroll-61</b><span>Scroll · Scroll Animation</span></div></article><article class="card" data-cat="Scroll" data-id="scroll-62">
+<img loading="lazy" src="assets/previews/scroll-62-500.webp" alt="scroll-62">
+<video loop muted playsinline preload="none" data-src="assets/previews/scroll-62-650.webm"></video>
+<div class="meta"><b>scroll-62</b><span>Scroll · Scroll Animation</span></div></article><article class="card" data-cat="Scroll" data-id="scroll-63">
+<img loading="lazy" src="assets/previews/scroll-63-500.webp" alt="scroll-63">
+<video loop muted playsinline preload="none" data-src="assets/previews/scroll-63-650.webm"></video>
+<div class="meta"><b>scroll-63</b><span>Scroll · Scroll Animation</span></div></article><article class="card" data-cat="Scroll" data-id="scroll-64">
+<img loading="lazy" src="assets/previews/scroll-64-500.webp" alt="scroll-64">
+<video loop muted playsinline preload="none" data-src="assets/previews/scroll-64-650.webm"></video>
+<div class="meta"><b>scroll-64</b><span>Scroll · Scroll Animation</span></div></article><article class="card" data-cat="Scroll" data-id="scroll-65">
+<img loading="lazy" src="assets/previews/scroll-65-500.webp" alt="scroll-65">
+<video loop muted playsinline preload="none" data-src="assets/previews/scroll-65-650.webm"></video>
+<div class="meta"><b>scroll-65</b><span>Scroll · Scroll Animation</span></div></article><article class="card" data-cat="Scroll" data-id="scroll-66">
+<img loading="lazy" src="assets/previews/scroll-66-500.webp" alt="scroll-66">
+<video loop muted playsinline preload="none" data-src="assets/previews/scroll-66-650.webm"></video>
+<div class="meta"><b>scroll-66</b><span>Scroll · Scroll Animation</span></div></article><article class="card" data-cat="Scroll" data-id="scroll-67">
+<img loading="lazy" src="assets/previews/scroll-67-500.webp" alt="scroll-67">
+<video loop muted playsinline preload="none" data-src="assets/previews/scroll-67-650.webm"></video>
+<div class="meta"><b>scroll-67</b><span>Scroll · Scroll Animation</span></div></article><article class="card" data-cat="Scroll" data-id="scroll-68">
+<img loading="lazy" src="assets/previews/scroll-68-500.webp" alt="scroll-68">
+<video loop muted playsinline preload="none" data-src="assets/previews/scroll-68-650.webm"></video>
+<div class="meta"><b>scroll-68</b><span>Scroll · Scroll Animation</span></div></article><article class="card" data-cat="Scroll" data-id="scroll-69">
+<img loading="lazy" src="assets/previews/scroll-69-500.webp" alt="scroll-69">
+<video loop muted playsinline preload="none" data-src="assets/previews/scroll-69-650.webm"></video>
+<div class="meta"><b>scroll-69</b><span>Scroll · Scroll Animation</span></div></article><article class="card" data-cat="Scroll" data-id="scroll-7">
+<img loading="lazy" src="assets/previews/scroll-7-500.webp" alt="scroll-7">
+<video loop muted playsinline preload="none" data-src="assets/previews/scroll-7-650.webm"></video>
+<div class="meta"><b>scroll-7</b><span>Scroll · Scroll Animation</span></div></article><article class="card" data-cat="Scroll" data-id="scroll-70">
+<img loading="lazy" src="assets/previews/scroll-70-500.webp" alt="scroll-70">
+<video loop muted playsinline preload="none" data-src="assets/previews/scroll-70-650.webm"></video>
+<div class="meta"><b>scroll-70</b><span>Scroll · Scroll Animation</span></div></article><article class="card" data-cat="Scroll" data-id="scroll-71">
+<img loading="lazy" src="assets/previews/scroll-71-500.webp" alt="scroll-71">
+<video loop muted playsinline preload="none" data-src="assets/previews/scroll-71-650.webm"></video>
+<div class="meta"><b>scroll-71</b><span>Scroll · Scroll Animation</span></div></article><article class="card" data-cat="Scroll" data-id="scroll-72">
+<img loading="lazy" src="assets/previews/scroll-72-500.webp" alt="scroll-72">
+<video loop muted playsinline preload="none" data-src="assets/previews/scroll-72-650.webm"></video>
+<div class="meta"><b>scroll-72</b><span>Scroll · Scroll Animation</span></div></article><article class="card" data-cat="Scroll" data-id="scroll-73">
+<img loading="lazy" src="assets/previews/scroll-73-500.webp" alt="scroll-73">
+<video loop muted playsinline preload="none" data-src="assets/previews/scroll-73-650.webm"></video>
+<div class="meta"><b>scroll-73</b><span>Scroll · Scroll Animation</span></div></article><article class="card" data-cat="Scroll" data-id="scroll-8">
+<img loading="lazy" src="assets/previews/scroll-8-500.webp" alt="scroll-8">
+<video loop muted playsinline preload="none" data-src="assets/previews/scroll-8-650.webm"></video>
+<div class="meta"><b>scroll-8</b><span>Scroll · Scroll Animation</span></div></article><article class="card" data-cat="Scroll" data-id="scroll-9">
+<img loading="lazy" src="assets/previews/scroll-9-500.webp" alt="scroll-9">
+<video loop muted playsinline preload="none" data-src="assets/previews/scroll-9-650.webm"></video>
+<div class="meta"><b>scroll-9</b><span>Scroll · Scroll Animation</span></div></article><article class="card" data-cat="Sliders" data-id="sliders-1">
+<img loading="lazy" src="assets/previews/sliders-1-500.webp" alt="sliders-1">
+<video loop muted playsinline preload="none" data-src="assets/previews/sliders-1-650.webm"></video>
+<div class="meta"><b>sliders-1</b><span>Sliders · Slider</span></div></article><article class="card" data-cat="Sliders" data-id="sliders-10">
+<img loading="lazy" src="assets/previews/sliders-10-500.webp" alt="sliders-10">
+<video loop muted playsinline preload="none" data-src="assets/previews/sliders-10-650.webm"></video>
+<div class="meta"><b>sliders-10</b><span>Sliders · Slider</span></div></article><article class="card" data-cat="Sliders" data-id="sliders-11">
+<img loading="lazy" src="assets/previews/sliders-11-500.webp" alt="sliders-11">
+<video loop muted playsinline preload="none" data-src="assets/previews/sliders-11-650.webm"></video>
+<div class="meta"><b>sliders-11</b><span>Sliders · Slider</span></div></article><article class="card" data-cat="Sliders" data-id="sliders-14">
+<img loading="lazy" src="assets/previews/sliders-14-500.webp" alt="sliders-14">
+<video loop muted playsinline preload="none" data-src="assets/previews/sliders-14-650.webm"></video>
+<div class="meta"><b>sliders-14</b><span>Sliders · Slider</span></div></article><article class="card" data-cat="Sliders" data-id="sliders-15">
+<img loading="lazy" src="assets/previews/sliders-15-500.webp" alt="sliders-15">
+<video loop muted playsinline preload="none" data-src="assets/previews/sliders-15-650.webm"></video>
+<div class="meta"><b>sliders-15</b><span>Sliders · Slider</span></div></article><article class="card" data-cat="Sliders" data-id="sliders-16">
+<img loading="lazy" src="assets/previews/sliders-16-500.webp" alt="sliders-16">
+<video loop muted playsinline preload="none" data-src="assets/previews/sliders-16-650.webm"></video>
+<div class="meta"><b>sliders-16</b><span>Sliders · Slider</span></div></article><article class="card" data-cat="Sliders" data-id="sliders-17">
+<img loading="lazy" src="assets/previews/sliders-17-500.webp" alt="sliders-17">
+<video loop muted playsinline preload="none" data-src="assets/previews/sliders-17-650.webm"></video>
+<div class="meta"><b>sliders-17</b><span>Sliders · Slider</span></div></article><article class="card" data-cat="Sliders" data-id="sliders-18">
+<img loading="lazy" src="assets/previews/sliders-18-500.webp" alt="sliders-18">
+<video loop muted playsinline preload="none" data-src="assets/previews/sliders-18-650.webm"></video>
+<div class="meta"><b>sliders-18</b><span>Sliders · Slider</span></div></article><article class="card" data-cat="Sliders" data-id="sliders-19">
+<img loading="lazy" src="assets/previews/sliders-19-500.webp" alt="sliders-19">
+<video loop muted playsinline preload="none" data-src="assets/previews/sliders-19-650.webm"></video>
+<div class="meta"><b>sliders-19</b><span>Sliders · Sliders</span></div></article><article class="card" data-cat="Sliders" data-id="sliders-20">
+<img loading="lazy" src="assets/previews/sliders-20-500.webp" alt="sliders-20">
+<video loop muted playsinline preload="none" data-src="assets/previews/sliders-20-650.webm"></video>
+<div class="meta"><b>sliders-20</b><span>Sliders · Sliders</span></div></article><article class="card" data-cat="Sliders" data-id="sliders-21">
+<img loading="lazy" src="assets/previews/sliders-21-500.webp" alt="sliders-21">
+<video loop muted playsinline preload="none" data-src="assets/previews/sliders-21-650.webm"></video>
+<div class="meta"><b>sliders-21</b><span>Sliders · Sliders</span></div></article><article class="card" data-cat="Sliders" data-id="sliders-22">
+<img loading="lazy" src="assets/previews/sliders-22-500.webp" alt="sliders-22">
+<video loop muted playsinline preload="none" data-src="assets/previews/sliders-22-650.webm"></video>
+<div class="meta"><b>sliders-22</b><span>Sliders · Sliders</span></div></article><article class="card" data-cat="Sliders" data-id="sliders-23">
+<img loading="lazy" src="assets/previews/sliders-23-500.webp" alt="sliders-23">
+<video loop muted playsinline preload="none" data-src="assets/previews/sliders-23-650.webm"></video>
+<div class="meta"><b>sliders-23</b><span>Sliders · Scroll</span></div></article><article class="card" data-cat="Sliders" data-id="sliders-24">
+<img loading="lazy" src="assets/previews/sliders-24-500.webp" alt="sliders-24">
+<video loop muted playsinline preload="none" data-src="assets/previews/sliders-24-650.webm"></video>
+<div class="meta"><b>sliders-24</b><span>Sliders · Slider</span></div></article><article class="card" data-cat="Sliders" data-id="sliders-25">
+<img loading="lazy" src="assets/previews/sliders-25-500.webp" alt="sliders-25">
+<video loop muted playsinline preload="none" data-src="assets/previews/sliders-25-650.webm"></video>
+<div class="meta"><b>sliders-25</b><span>Sliders · Slider</span></div></article><article class="card" data-cat="Sliders" data-id="sliders-26">
+<img loading="lazy" src="assets/previews/sliders-26-500.webp" alt="sliders-26">
+<video loop muted playsinline preload="none" data-src="assets/previews/sliders-26-650.webm"></video>
+<div class="meta"><b>sliders-26</b><span>Sliders · Slider</span></div></article><article class="card" data-cat="Sliders" data-id="sliders-3">
+<img loading="lazy" src="assets/previews/sliders-3-500.webp" alt="sliders-3">
+<video loop muted playsinline preload="none" data-src="assets/previews/sliders-3-650.webm"></video>
+<div class="meta"><b>sliders-3</b><span>Sliders · Slider</span></div></article><article class="card" data-cat="Sliders" data-id="sliders-4">
+<img loading="lazy" src="assets/previews/sliders-4-500.webp" alt="sliders-4">
+<video loop muted playsinline preload="none" data-src="assets/previews/sliders-4-650.webm"></video>
+<div class="meta"><b>sliders-4</b><span>Sliders · Slider</span></div></article><article class="card" data-cat="Sliders" data-id="sliders-5">
+<img loading="lazy" src="assets/previews/sliders-5-500.webp" alt="sliders-5">
+<video loop muted playsinline preload="none" data-src="assets/previews/sliders-5-650.webm"></video>
+<div class="meta"><b>sliders-5</b><span>Sliders · Slider</span></div></article><article class="card" data-cat="Sliders" data-id="sliders-6">
+<img loading="lazy" src="assets/previews/sliders-6-500.webp" alt="sliders-6">
+<video loop muted playsinline preload="none" data-src="assets/previews/sliders-6-650.webm"></video>
+<div class="meta"><b>sliders-6</b><span>Sliders · Slider</span></div></article><article class="card" data-cat="Sliders" data-id="sliders-7">
+<img loading="lazy" src="assets/previews/sliders-7-500.webp" alt="sliders-7">
+<video loop muted playsinline preload="none" data-src="assets/previews/sliders-7-650.webm"></video>
+<div class="meta"><b>sliders-7</b><span>Sliders · Slider</span></div></article><article class="card" data-cat="Sliders" data-id="sliders-8">
+<img loading="lazy" src="assets/previews/sliders-8-500.webp" alt="sliders-8">
+<video loop muted playsinline preload="none" data-src="assets/previews/sliders-8-650.webm"></video>
+<div class="meta"><b>sliders-8</b><span>Sliders · Slider</span></div></article><article class="card" data-cat="Sliders" data-id="sliders-9">
+<img loading="lazy" src="assets/previews/sliders-9-500.webp" alt="sliders-9">
+<video loop muted playsinline preload="none" data-src="assets/previews/sliders-9-650.webm"></video>
+<div class="meta"><b>sliders-9</b><span>Sliders · Slider</span></div></article><article class="card" data-cat="Text" data-id="text-1">
+<img loading="lazy" src="assets/previews/text-1-500.webp" alt="text-1">
+<video loop muted playsinline preload="none" data-src="assets/previews/text-1-650.webm"></video>
+<div class="meta"><b>text-1</b><span>Text · Text Animation</span></div></article><article class="card" data-cat="Text" data-id="text-10">
+<img loading="lazy" src="assets/previews/text-10-500.webp" alt="text-10">
+<video loop muted playsinline preload="none" data-src="assets/previews/text-10-650.webm"></video>
+<div class="meta"><b>text-10</b><span>Text · Text Animation</span></div></article><article class="card" data-cat="Text" data-id="text-11">
+<img loading="lazy" src="assets/previews/text-11-500.webp" alt="text-11">
+<video loop muted playsinline preload="none" data-src="assets/previews/text-11-650.webm"></video>
+<div class="meta"><b>text-11</b><span>Text · Text Animation</span></div></article><article class="card" data-cat="Text" data-id="text-12">
+<img loading="lazy" src="assets/previews/text-12-500.webp" alt="text-12">
+<video loop muted playsinline preload="none" data-src="assets/previews/text-12-650.webm"></video>
+<div class="meta"><b>text-12</b><span>Text · Text Animation</span></div></article><article class="card" data-cat="Text" data-id="text-13">
+<img loading="lazy" src="assets/previews/text-13-500.webp" alt="text-13">
+<video loop muted playsinline preload="none" data-src="assets/previews/text-13-650.webm"></video>
+<div class="meta"><b>text-13</b><span>Text · Text Animation</span></div></article><article class="card" data-cat="Text" data-id="text-14">
+<img loading="lazy" src="assets/previews/text-14-500.webp" alt="text-14">
+<video loop muted playsinline preload="none" data-src="assets/previews/text-14-650.webm"></video>
+<div class="meta"><b>text-14</b><span>Text · Text Animation</span></div></article><article class="card" data-cat="Text" data-id="text-15">
+<img loading="lazy" src="assets/previews/text-15-500.webp" alt="text-15">
+<video loop muted playsinline preload="none" data-src="assets/previews/text-15-650.webm"></video>
+<div class="meta"><b>text-15</b><span>Text · Text Animation</span></div></article><article class="card" data-cat="Text" data-id="text-16">
+<img loading="lazy" src="assets/previews/text-16-500.webp" alt="text-16">
+<video loop muted playsinline preload="none" data-src="assets/previews/text-16-650.webm"></video>
+<div class="meta"><b>text-16</b><span>Text · Text Animation</span></div></article><article class="card" data-cat="Text" data-id="text-17">
+<img loading="lazy" src="assets/previews/text-17-500.webp" alt="text-17">
+<video loop muted playsinline preload="none" data-src="assets/previews/text-17-650.webm"></video>
+<div class="meta"><b>text-17</b><span>Text · Text Animation</span></div></article><article class="card" data-cat="Text" data-id="text-18">
+<img loading="lazy" src="assets/previews/text-18-500.webp" alt="text-18">
+<video loop muted playsinline preload="none" data-src="assets/previews/text-18-650.webm"></video>
+<div class="meta"><b>text-18</b><span>Text · Text Animation</span></div></article><article class="card" data-cat="Text" data-id="text-2">
+<img loading="lazy" src="assets/previews/text-2-500.webp" alt="text-2">
+<video loop muted playsinline preload="none" data-src="assets/previews/text-2-650.webm"></video>
+<div class="meta"><b>text-2</b><span>Text · Text Animation</span></div></article><article class="card" data-cat="Text" data-id="text-3">
+<img loading="lazy" src="assets/previews/text-3-500.webp" alt="text-3">
+<video loop muted playsinline preload="none" data-src="assets/previews/text-3-650.webm"></video>
+<div class="meta"><b>text-3</b><span>Text · Text Animation</span></div></article><article class="card" data-cat="Text" data-id="text-4">
+<img loading="lazy" src="assets/previews/text-4-500.webp" alt="text-4">
+<video loop muted playsinline preload="none" data-src="assets/previews/text-4-650.webm"></video>
+<div class="meta"><b>text-4</b><span>Text · Text Animation</span></div></article><article class="card" data-cat="WebGL" data-id="webgl-1">
+<img loading="lazy" src="assets/previews/webgl-1-500.webp" alt="webgl-1">
+<video loop muted playsinline preload="none" data-src="assets/previews/webgl-1-650.webm"></video>
+<div class="meta"><b>webgl-1</b><span>WebGL · WebGL Shader</span></div></article><article class="card" data-cat="WebGL" data-id="webgl-10">
+<img loading="lazy" src="assets/previews/webgl-10-500.webp" alt="webgl-10">
+<video loop muted playsinline preload="none" data-src="assets/previews/webgl-10-650.webm"></video>
+<div class="meta"><b>webgl-10</b><span>WebGL · WebGL Shader</span></div></article><article class="card" data-cat="WebGL" data-id="webgl-11">
+<img loading="lazy" src="assets/previews/webgl-11-500.webp" alt="webgl-11">
+<video loop muted playsinline preload="none" data-src="assets/previews/webgl-11-650.webm"></video>
+<div class="meta"><b>webgl-11</b><span>WebGL · WebGL Shader</span></div></article><article class="card" data-cat="WebGL" data-id="webgl-12">
+<img loading="lazy" src="assets/previews/webgl-12-500.webp" alt="webgl-12">
+<video loop muted playsinline preload="none" data-src="assets/previews/webgl-12-650.webm"></video>
+<div class="meta"><b>webgl-12</b><span>WebGL · WebGL Shader</span></div></article><article class="card" data-cat="WebGL" data-id="webgl-13">
+<img loading="lazy" src="assets/previews/webgl-13-500.webp" alt="webgl-13">
+<video loop muted playsinline preload="none" data-src="assets/previews/webgl-13-650.webm"></video>
+<div class="meta"><b>webgl-13</b><span>WebGL · WebGL Shader</span></div></article><article class="card" data-cat="WebGL" data-id="webgl-14">
+<img loading="lazy" src="assets/previews/webgl-14-500.webp" alt="webgl-14">
+<video loop muted playsinline preload="none" data-src="assets/previews/webgl-14-650.webm"></video>
+<div class="meta"><b>webgl-14</b><span>WebGL · WebGL Shader</span></div></article><article class="card" data-cat="WebGL" data-id="webgl-15">
+<img loading="lazy" src="assets/previews/webgl-15-500.webp" alt="webgl-15">
+<video loop muted playsinline preload="none" data-src="assets/previews/webgl-15-650.webm"></video>
+<div class="meta"><b>webgl-15</b><span>WebGL · WebGL Shader</span></div></article><article class="card" data-cat="WebGL" data-id="webgl-16">
+<img loading="lazy" src="assets/previews/webgl-16-500.webp" alt="webgl-16">
+<video loop muted playsinline preload="none" data-src="assets/previews/webgl-16-650.webm"></video>
+<div class="meta"><b>webgl-16</b><span>WebGL · WebGL Shader</span></div></article><article class="card" data-cat="WebGL" data-id="webgl-17">
+<img loading="lazy" src="assets/previews/webgl-17-500.webp" alt="webgl-17">
+<video loop muted playsinline preload="none" data-src="assets/previews/webgl-17-650.webm"></video>
+<div class="meta"><b>webgl-17</b><span>WebGL · WebGL Animation</span></div></article><article class="card" data-cat="WebGL" data-id="webgl-18">
+<img loading="lazy" src="assets/previews/webgl-18-500.webp" alt="webgl-18">
+<video loop muted playsinline preload="none" data-src="assets/previews/webgl-18-650.webm"></video>
+<div class="meta"><b>webgl-18</b><span>WebGL · WebGL Animation</span></div></article><article class="card" data-cat="WebGL" data-id="webgl-19">
+<img loading="lazy" src="assets/previews/webgl-19-500.webp" alt="webgl-19">
+<video loop muted playsinline preload="none" data-src="assets/previews/webgl-19-650.webm"></video>
+<div class="meta"><b>webgl-19</b><span>WebGL · WebGL Animation</span></div></article><article class="card" data-cat="WebGL" data-id="webgl-2">
+<img loading="lazy" src="assets/previews/webgl-2-500.webp" alt="webgl-2">
+<video loop muted playsinline preload="none" data-src="assets/previews/webgl-2-650.webm"></video>
+<div class="meta"><b>webgl-2</b><span>WebGL · WebGL Shader</span></div></article><article class="card" data-cat="WebGL" data-id="webgl-3">
+<img loading="lazy" src="assets/previews/webgl-3-500.webp" alt="webgl-3">
+<video loop muted playsinline preload="none" data-src="assets/previews/webgl-3-650.webm"></video>
+<div class="meta"><b>webgl-3</b><span>WebGL · WebGL Shader</span></div></article><article class="card" data-cat="WebGL" data-id="webgl-4">
+<img loading="lazy" src="assets/previews/webgl-4-500.webp" alt="webgl-4">
+<video loop muted playsinline preload="none" data-src="assets/previews/webgl-4-650.webm"></video>
+<div class="meta"><b>webgl-4</b><span>WebGL · WebGL Shader</span></div></article><article class="card" data-cat="WebGL" data-id="webgl-5">
+<img loading="lazy" src="assets/previews/webgl-5-500.webp" alt="webgl-5">
+<video loop muted playsinline preload="none" data-src="assets/previews/webgl-5-650.webm"></video>
+<div class="meta"><b>webgl-5</b><span>WebGL · WebGL Shader</span></div></article><article class="card" data-cat="WebGL" data-id="webgl-6">
+<img loading="lazy" src="assets/previews/webgl-6-500.webp" alt="webgl-6">
+<video loop muted playsinline preload="none" data-src="assets/previews/webgl-6-650.webm"></video>
+<div class="meta"><b>webgl-6</b><span>WebGL · WebGL Shader</span></div></article><article class="card" data-cat="WebGL" data-id="webgl-7">
+<img loading="lazy" src="assets/previews/webgl-7-500.webp" alt="webgl-7">
+<video loop muted playsinline preload="none" data-src="assets/previews/webgl-7-650.webm"></video>
+<div class="meta"><b>webgl-7</b><span>WebGL · WebGL Shader</span></div></article><article class="card" data-cat="WebGL" data-id="webgl-8">
+<img loading="lazy" src="assets/previews/webgl-8-500.webp" alt="webgl-8">
+<video loop muted playsinline preload="none" data-src="assets/previews/webgl-8-650.webm"></video>
+<div class="meta"><b>webgl-8</b><span>WebGL · WebGL Shader</span></div></article><article class="card" data-cat="WebGL" data-id="webgl-9">
+<img loading="lazy" src="assets/previews/webgl-9-500.webp" alt="webgl-9">
+<video loop muted playsinline preload="none" data-src="assets/previews/webgl-9-650.webm"></video>
+<div class="meta"><b>webgl-9</b><span>WebGL · WebGL Shader</span></div></article></main>
+<div id="view"><b id="vt"></b><button onclick="closeV()">✕</button><video id="vv" loop muted playsinline controls></video></div>
+<script>
+let cat='All';const cards=[...document.querySelectorAll('.card')];
+function apply(){const q=document.getElementById('q').value.toLowerCase();let n=0;cards.forEach(c=>{const ok=(cat==='All'||c.dataset.cat===cat)&&(c.dataset.id.includes(q)||c.dataset.cat.toLowerCase().includes(q));c.style.display=ok?'':'none';if(ok)n++});document.getElementById('count').textContent=n+' components shown'}
+document.getElementById('q').oninput=apply;
+document.querySelectorAll('.chip').forEach(b=>b.onclick=()=>{document.querySelectorAll('.chip').forEach(x=>x.classList.remove('on'));b.classList.add('on');cat=b.dataset.cat;apply()});
+cards.forEach(c=>{const v=c.querySelector('video');c.onmouseenter=()=>{if(!v.src)v.src=v.dataset.src;v.play().catch(()=>{})};c.onmouseleave=()=>v.pause();c.onclick=()=>{const vv=document.getElementById('vv');vv.src=v.dataset.src;document.getElementById('vt').textContent=c.dataset.id+' — '+c.dataset.cat;document.getElementById('view').classList.add('open');vv.play().catch(()=>{})}});
+function closeV(){const vv=document.getElementById('vv');vv.pause();vv.removeAttribute('src');vv.load();document.getElementById('view').classList.remove('open')}
+apply();
+</script></body></html>
